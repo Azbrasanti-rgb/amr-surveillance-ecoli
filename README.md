@@ -2,7 +2,7 @@
 
 Analicé los antibiogramas de *Escherichia coli* del portal AMR del EMBL-EBI para responder tres preguntas: qué tan frecuente es la resistencia a cada antibiótico, cuántos aislados son multirresistentes y si eso cambia según el sitio de aislamiento y el año. La descarga, el control de calidad y el análisis están en scripts que se pueden volver a correr.
 
-> Hice este proyecto con ayuda de IA (Claude y GitHub Copilot). La IA me guió con el código y con los métodos; yo ejecuté cada script y revisé las salidas.
+> Hice este proyecto con ayuda de IA (Claude y GitHub Copilot). La IA me guió con algunas partes del código y métodos; yo ejecuté cada script y revisé las salidas.
 
 ## Datos
 
